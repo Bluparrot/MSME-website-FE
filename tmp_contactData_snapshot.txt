@@ -1,0 +1,36 @@
+﻿export const contactInfoData = [
+  {
+    title: "Office Address",
+    value: "Defence & Aerospace MSME Federation, Sector 12, Dwarka, New Delhi - 110075"
+  },
+  {
+    title: "Email",
+    value: "info@msme.org"
+  },
+  {
+    title: "Phone",
+    value: "+91 11 1234 5678"
+  },
+  {
+    title: "Business Hours",
+    value: "Monâ€“Fri: 9 AM â€“ 6 PM"
+  }
+];
+
+export const visitStepsData = [
+  {
+    step: 1,
+    title: "Schedule Appointment",
+    description: "Call or email to schedule a meeting with our team."
+  },
+  {
+    step: 2,
+    title: "Bring Documents",
+    description: "Carry relevant company documents and identification."
+  },
+  {
+    step: 3,
+    title: "Visit Office",
+    description: "Meet our team at the New Delhi office."
+  }
+];
